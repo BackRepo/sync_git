@@ -128,7 +128,7 @@ jobs:
           - REPO_URL: 'https://github.com/VentusUta/BewlyBewly-AveMujica.git'
             GITLAB_REPO: 'VentusUta_BewlyBewly-AveMujica_v3'
           - REPO_URL: 'https://github.com/injoyai/tdx.git'
-            GITLAB_REPO: 'injoyai_tdx_v2'
+            GITLAB_REPO: 'injoyai_tdx_v3'
           - REPO_URL: 'https://github.com/electkismet/eltdx.git'
             GITLAB_REPO: 'electkismet_eltdx_v2'
             
