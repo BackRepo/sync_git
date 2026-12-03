@@ -46,7 +46,6 @@ jobs:
           - 'https://git.um-react.app/um/hwyy-frida-dump.git'
           
           - 'https://github.com/spencerwooo/onedrive-vercel-index.git'
-          - 'https://github.com/2dust/v2rayN.git'
           - 'https://github.com/2dust/v2rayNG.git'
           - 'https://github.com/2dust/clashN.git'
           # This repo move to https://github.com/v2fly/v2ray-core.git
@@ -131,7 +130,9 @@ jobs:
             GITLAB_REPO: 'injoyai_tdx_v3'
           - REPO_URL: 'https://github.com/electkismet/eltdx.git'
             GITLAB_REPO: 'electkismet_eltdx_v2'
-            
+
+          - REPO_URL: 'https://github.com/2dust/v2rayN.git'
+            GITLAB_REPO: 'v2rayN_v2'
             
           
 
